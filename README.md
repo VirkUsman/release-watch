@@ -1,7 +1,5 @@
 # release-watch
 
-_Built with AI assistance._
-
 Ships a small API to AWS with Terraform, measures it with Prometheus, and lets a new
 release take live traffic only as far as the numbers allow.
 
